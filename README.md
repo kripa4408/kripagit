@@ -1,2 +1,2 @@
 # kripagit
-My first git repository
+My first Git Repository.
